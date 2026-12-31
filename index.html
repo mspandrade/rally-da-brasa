@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rally da Brasa</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 0L32 16L16 32L0 16Z' fill='%2314110e'/><path d='M16 2L30 16L16 30L2 16Z' fill='%23ffa21c'/><path d='M16 6C17 11 23 13 22 19C21 24 18 25 16 25C13 25 10 23 10 19C10 15 13 14 13 11C15 12 15 14 15 15C17 12 17 9 16 6Z' fill='%23d22a0e'/></svg>">
+<link rel="stylesheet" href="assets/fonte.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="left"><div id="place"><b id="pos">1</b><span id="posn">/6</span><small id="lap"></small></div><ol id="board"></ol></div>
+  <div id="notes"><div id="note" hidden><svg viewBox="0 0 100 100" aria-hidden="true"><path id="sign" d="M50 2L98 50L50 98L2 50Z"/><path id="frame" d="M50 8L92 50L50 92L8 50Z"/><g transform="translate(50 47) scale(.62) translate(-50 -50)"><path id="arrow" fill="none"/><path id="head"/></g></svg><div><b id="ntext"></b><span id="ndist"></span></div></div><div id="next" hidden></div></div>
+  <div id="times"><div><span>Tempo</span><b id="t"></b></div><div><span>Volta</span><b id="tl"></b></div><div><span>Melhor</span><b id="tb"></b></div></div>
+  <div id="split"></div>
+  <canvas id="map" width="380" height="380"></canvas>
+  <svg id="dano" viewBox="0 0 52 104" role="img" aria-label="Danos do carro" hidden stroke="#14301f" stroke-width="2"><path id="dF" d="M9 26 L11 8 Q26 1 41 8 L43 26 Z"/><path id="dL" d="M7 29 L15 34 L15 72 L7 77 Z"/><path id="dR" d="M45 29 L37 34 L37 72 L45 77 Z"/><path id="dT" d="M18 35 L34 35 L34 71 L18 71 Z"/><path id="dB" d="M9 80 L43 80 L41 97 Q26 102 11 97 Z"/></svg>
+  <div id="speed"><canvas id="rev" width="660" height="66"></canvas><div><span id="gear">1</span><b id="kmh">0</b><small id="unit">km/h</small></div></div>
+  <div id="style" aria-hidden="true"></div>
+  <div id="msg" role="status"></div>
+</div>
+<div id="bars" aria-hidden="true"></div>
+<div id="card" hidden><b></b><span></span></div>
+<div id="count"></div>
+<div id="rep" hidden>
+  <div id="rtag">Replay</div>
+  <div id="rbar"><input id="rpos" type="range" min="0" max="1000" value="0" aria-label="Posição no replay"><div id="rbtn"></div></div>
+</div>
+<div id="foto" hidden><div id="fbar"></div></div>
+<div id="fps" hidden></div>
+<main id="menu" hidden></main>
+<div id="ready" hidden><b>Aperte qualquer tecla para largar</b></div>
+<div id="load"><div id="lmap"></div><div id="lhead"></div><div id="lfoot"><div id="lbar"><i></i></div><p id="lfrase"></p><p id="ltext">Abrindo o mapa…</p></div></div>
+<script src="js/util.js"></script><script src="js/fagulha.js"></script><script src="js/marca.js"></script><script src="js/stages.js"></script><script src="js/career.js"></script><script src="js/loading.js"></script>
+<script src="assets/models.js"></script><script src="assets/textures.js"></script><script src="assets/cabin.js"></script>
+<script src="js/textures.js"></script><script src="js/track.js"></script><script src="js/world.js"></script><script src="js/crowd.js"></script><script src="js/breakables.js"></script><script src="js/mata.js"></script><script src="js/flora.js"></script><script src="js/trackside.js"></script><script src="js/beira.js"></script><script src="js/largada.js"></script><script src="js/regiao.js"></script><script src="js/estilo.js"></script><script src="js/car.js"></script><script src="js/damage.js"></script><script src="js/garage.js"></script><script src="js/cockpit.js"></script><script src="js/fx.js"></script><script src="js/weather.js"></script><script src="js/banda.js"></script>
+<script src="js/audio.js"></script><script src="js/post.js"></script><script src="js/replay.js"></script><script src="js/skill.js"></script><script src="js/assist.js"></script><script src="js/hud.js"></script><script src="js/ui.js"></script><script src="js/main.js"></script>
+</body>
+</html>
